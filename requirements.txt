@@ -1,0 +1,8 @@
+streamlit>=1.32
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+scikit-image>=0.22
+torch>=2.1
+torchvision>=0.16
+realesrgan>=0.3.0
